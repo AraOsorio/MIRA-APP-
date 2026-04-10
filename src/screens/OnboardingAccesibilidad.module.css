@@ -1,0 +1,117 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px var(--page-padding) 32px;
+  gap: 28px;
+}
+
+/* Illustration */
+.illustrationWrap {
+  position: relative;
+  width: 256px;
+  height: 256px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.illustrationGlow {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-green-decor);
+  opacity: 0.35;
+  filter: blur(20px);
+}
+
+.illustrationCard {
+  width: 184px;
+  height: 159px;
+  background: var(--color-bg-white);
+  border-radius: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 8px 32px rgba(15, 82, 56, 0.12);
+}
+
+/* Content */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 326px;
+  width: 100%;
+}
+
+.title {
+  font-family: var(--font-body);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+  line-height: 1.2;
+}
+
+.description {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Actions */
+.actions {
+  width: 100%;
+  max-width: 326px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.btnPrimary {
+  width: 100%;
+  height: 60px;
+  background: var(--color-green-cta);
+  color: var(--color-bg-white);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-lg-cta);
+  font-weight: var(--fw-bold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnPrimary:hover  { opacity: 0.92; }
+.btnPrimary:active { transform: scale(0.97); }
+
+.btnSecondary {
+  width: 100%;
+  height: 56px;
+  background: var(--color-green-light);
+  color: var(--color-green-primary);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnSecondary:hover  { opacity: 0.85; }
+.btnSecondary:active { transform: scale(0.97); }
+
+.bottomDecor {
+  height: 48px;
+  background: linear-gradient(to top, rgba(250,250,248,0.9), transparent);
+  flex-shrink: 0;
+}

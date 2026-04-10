@@ -1,0 +1,96 @@
+/* ============================================
+   MIRA — Design Tokens
+   Extraídos directamente del archivo Figma
+   "MIRA Wireframe Alta" (L9MZLj9ieO8kpfyLsIGkeu)
+   ============================================ */
+
+:root {
+  /* --- Backgrounds --- */
+  --color-bg:             #fafaf8;
+  --color-bg-alt:         #f9f9f7;
+  --color-bg-card:        #f4f4f2;
+  --color-bg-icon:        #f5f4ee;
+  --color-bg-white:       #ffffff;
+
+  /* --- Green Scale (brand) --- */
+  --color-green-primary:  #0f5238;
+  --color-green-cta:      #12623a;
+  --color-green-dark:     #295233;
+  --color-green-mid:      #2d6a4f;
+  --color-green-link:     #006c48;
+  --color-green-light:    #f1f7f1;
+  --color-green-accent:   #b1f0ce;
+  --color-green-decor:    #92f7c3;
+
+  /* --- Purple / AI accent --- */
+  --color-purple-bg:      #e3dfff;
+  --color-purple-icon:    #3623cb;
+  --color-purple-text:    rgba(54, 35, 203, 0.70);
+
+  /* --- Text --- */
+  --color-text-primary:   #1a1c1b;
+  --color-text-secondary: #404943;
+  --color-text-near-black:#12100b;
+  --color-text-placeholder:#707973;
+
+  /* --- UI Neutrals --- */
+  --color-border:         #e2e3e1;
+  --color-empty-day:      #d9d9d9;
+
+  /* --- Typography --- */
+  --font-ui:       'Plus Jakarta Sans', sans-serif;
+  --font-body:     'DM Sans', sans-serif;
+
+  /* --- Font Weights --- */
+  --fw-regular:    400;
+  --fw-medium:     500;
+  --fw-semibold:   600;
+  --fw-bold:       700;
+  --fw-extrabold:  800;
+
+  /* --- Font Sizes --- */
+  --fs-xs:    10px;
+  --fs-sm:    11px;
+  --fs-badge: 12px;
+  --fs-label: 14px;
+  --fs-body:  16px;
+  --fs-cta:   17px;
+  --fs-lg-cta:18px;
+  --fs-nav:   20px;
+  --fs-h3:    20px;
+  --fs-sub:   18px;
+  --fs-h2:    30px;
+  --fs-h1:    32px;
+  --fs-hero:  60px;
+
+  /* --- Border Radius --- */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   24px;
+  --radius-xl:   32px;
+  --radius-full: 9999px;
+
+  /* --- Spacing --- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-7:  28px;
+  --space-8:  32px;
+
+  /* --- Layout --- */
+  --max-width:    390px;
+  --page-padding: 24px;
+
+  /* --- Animations --- */
+  --duration-fade: 250ms;
+  --ease-fade:     ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fade: 0ms;
+  }
+}

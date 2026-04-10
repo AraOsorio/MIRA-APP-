@@ -1,0 +1,128 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg-alt);
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px var(--page-padding) 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headerSection { display: flex; flex-direction: column; gap: 12px; }
+
+.title {
+  font-family: var(--font-ui);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.btnAdd {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 20px;
+  background: var(--color-green-cta);
+  color: var(--color-bg-white);
+  border-radius: 20px;
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  align-self: flex-start;
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnAdd:hover { opacity: 0.92; }
+
+.goalsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.goalCard {
+  background: var(--color-bg-white);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.goalInfo { flex: 1; display: flex; flex-direction: column; gap: 5px; }
+
+.goalName {
+  font-family: var(--font-body);
+  font-size: var(--fs-lg-cta);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.goalFreq {
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+}
+
+.goalProgressRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.progressTrack {
+  flex: 1;
+  height: 6px;
+  background: #eeeeec;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--color-green-primary);
+  border-radius: var(--radius-full);
+}
+
+.goalStatus {
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  color: var(--color-green-primary);
+}
+
+.goalActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.goalEditBtn,
+.goalDeleteBtn {
+  width: 31px;
+  height: 31px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--duration-fade) var(--ease-fade);
+}
+
+.goalEditBtn:hover  { background: var(--color-bg-card); }
+.goalDeleteBtn:hover { background: rgba(186,26,26,0.08); }

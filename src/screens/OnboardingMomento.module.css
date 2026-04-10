@@ -1,0 +1,116 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg-white);
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px var(--page-padding) 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headerSection { display: flex; flex-direction: column; gap: 12px; }
+
+.title {
+  font-family: var(--font-body);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-semibold);
+  color: var(--color-green-primary);
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: var(--fs-sub);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.optionsLabel {
+  font-family: var(--font-body);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-near-black);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.optionCard {
+  width: 100%;
+  padding: 20px 24px;
+  background: var(--color-bg-white);
+  border-radius: 48px;
+  border: 1.5px solid var(--color-border);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: all var(--duration-fade) var(--ease-fade);
+}
+
+.optionSelected {
+  background: var(--color-green-dark);
+  border-color: var(--color-green-dark);
+}
+
+.optionTitle {
+  font-family: var(--font-ui);
+  font-size: var(--fs-lg-cta);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+  transition: color var(--duration-fade) var(--ease-fade);
+}
+
+.optionSelected .optionTitle { color: var(--color-bg-white); }
+
+.optionDesc {
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+  transition: color var(--duration-fade) var(--ease-fade);
+}
+
+.optionSelected .optionDesc { color: rgba(255,255,255,0.80); }
+
+.footer {
+  padding: 16px var(--page-padding) 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btnPrimary {
+  width: 100%;
+  height: 60px;
+  background: var(--color-green-cta);
+  color: var(--color-bg-white);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-lg-cta);
+  font-weight: var(--fw-bold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnPrimary:hover { opacity: 0.92; }
+
+.btnSecondary {
+  width: 100%;
+  height: 56px;
+  background: var(--color-green-light);
+  color: var(--color-green-primary);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}

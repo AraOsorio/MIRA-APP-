@@ -1,0 +1,187 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg-alt);
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px var(--page-padding) 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headerSection { display: flex; flex-direction: column; gap: 10px; }
+
+.title {
+  font-family: var(--font-ui);
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.section { display: flex; flex-direction: column; gap: 12px; }
+
+.sectionLabel {
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-placeholder);
+  letter-spacing: 0.5px;
+}
+
+.activityGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.activityCard {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+  transition: all var(--duration-fade) var(--ease-fade);
+  border: 2px solid transparent;
+}
+
+.activitySelected {
+  background: var(--color-green-mid);
+  border-color: var(--color-green-primary);
+}
+
+.activityIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: #e2e3e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  transition: all var(--duration-fade) var(--ease-fade);
+}
+
+.activityIconSelected {
+  background: var(--color-green-primary);
+  color: var(--color-bg-white);
+}
+
+.activityLabel {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-secondary);
+  transition: color var(--duration-fade) var(--ease-fade);
+}
+
+.activitySelected .activityLabel { color: var(--color-green-primary); }
+
+.activitySub {
+  font-family: var(--font-ui);
+  font-size: var(--fs-badge);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-placeholder);
+  transition: color var(--duration-fade) var(--ease-fade);
+}
+
+.activitySelected .activitySub { color: #0e5138; }
+
+.freqHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.freqValue {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.freqNum {
+  font-family: var(--font-ui);
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--color-green-primary);
+  line-height: 1;
+}
+
+.freqUnit {
+  font-family: var(--font-ui);
+  font-size: var(--fs-sub);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+}
+
+.sliderWrap { display: flex; flex-direction: column; gap: 6px; }
+
+.slider {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--color-green-primary);
+  cursor: pointer;
+}
+
+.sliderTicks {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sliderTicks span {
+  font-family: var(--font-ui);
+  font-size: var(--fs-badge);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-placeholder);
+  width: 16px;
+  text-align: center;
+}
+
+.tickActive { color: var(--color-green-primary) !important; }
+
+.footer {
+  padding: 12px var(--page-padding) 8px;
+  background: linear-gradient(to bottom, transparent, var(--color-bg-alt) 30%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btnPrimary {
+  width: 100%;
+  height: 60px;
+  background: var(--color-green-cta);
+  color: var(--color-bg-white);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-lg-cta);
+  font-weight: var(--fw-bold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnPrimary:hover { opacity: 0.92; }
+
+.btnSecondary {
+  width: 100%;
+  height: 56px;
+  background: var(--color-green-light);
+  color: var(--color-green-primary);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}

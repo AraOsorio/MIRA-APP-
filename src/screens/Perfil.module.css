@@ -1,0 +1,207 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-bg-alt);
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px var(--page-padding) 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-family: var(--font-body);
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.statsSection { display: flex; flex-direction: column; gap: 16px; }
+
+.sectionTitle {
+  font-family: var(--font-ui);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.statCard {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-xl);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statIconWrap {}
+
+.statIconBg {
+  width: 34px;
+  height: 36px;
+  background: var(--color-green-mid);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statNum {
+  font-family: var(--font-ui);
+  font-size: 36px;
+  font-weight: var(--fw-extrabold);
+  color: var(--color-green-primary);
+  line-height: 1;
+}
+
+.statLabel {
+  font-family: var(--font-ui);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+}
+
+.streakLine {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.goalTracker {
+  background: var(--color-bg-card);
+  border-radius: 48px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.goalTrackerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.goalTrackerMeta,
+.goalTrackerName {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.badge {
+  background: var(--color-green-accent);
+  color: var(--color-green-primary);
+  font-family: var(--font-ui);
+  font-size: var(--fs-badge);
+  font-weight: var(--fw-bold);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.daysRow {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.dayItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.dayDone {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--color-green-mid);
+}
+
+.dayEmpty {
+  width: 15px;
+  height: 15px;
+  border-radius: var(--radius-sm);
+  background: var(--color-empty-day);
+}
+
+.dayLabel {
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-secondary);
+}
+
+.goalProgress {
+  font-family: var(--font-ui);
+  font-size: var(--fs-badge);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+}
+
+.btnMetas {
+  width: 100%;
+  height: 48px;
+  background: var(--color-green-cta);
+  color: var(--color-bg-white);
+  border-radius: 20px;
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnMetas:hover { opacity: 0.92; }
+
+.menuSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menuItem {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-xl);
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+
+.menuItem:hover { opacity: 0.80; }
+
+.menuLabel {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+}
+
+.btnLogout {
+  width: 100%;
+  height: 54px;
+  background: #df5c5c;
+  color: var(--color-bg-white);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-body);
+  font-size: var(--fs-cta);
+  font-weight: var(--fw-semibold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnLogout:hover { opacity: 0.88; }
