@@ -15,10 +15,10 @@ const DAYS = [
 ]
 
 const MENU = [
-  { id: 'cuenta', label: 'Cuenta', path: '/perfil/accesibilidad' },
+  { id: 'cuenta', label: 'Cuenta', path: '/perfil/cuenta' },
   { id: 'accesibilidad', label: 'Accesibilidad', path: '/perfil/accesibilidad' },
-  { id: 'privacidad', label: 'Privacidad', path: '#' },
-  { id: 'ayuda', label: 'Ayuda', path: '#' },
+  { id: 'privacidad', label: 'Privacidad', path: '/perfil/privacidad' },
+  { id: 'ayuda', label: 'Ayuda', path: '/perfil/ayuda' },
 ]
 
 export function Perfil() {

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AppHeader } from '../components/shared/AppHeader'
-import { BottomNav } from '../components/shared/BottomNav'
+
 import { AiCard } from '../components/shared/AiCard'
 import styles from './ElegirModo.module.css'
 
@@ -82,7 +82,6 @@ export function ElegirModo() {
         <p className={styles.step}>Paso 1 de 3</p>
       </footer>
 
-      <BottomNav />
     </div>
   )
 }

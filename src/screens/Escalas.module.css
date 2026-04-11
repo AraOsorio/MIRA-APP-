@@ -1,0 +1,149 @@
+.screen {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  background: var(--color-bg-alt);
+}
+
+.main {
+  padding: 20px var(--page-padding) 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 80px;
+}
+
+.headerSection { display: flex; flex-direction: column; gap: 6px; margin-bottom: 4px; }
+
+.title {
+  font-family: var(--font-ui);
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: var(--fs-sub);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.cards { display: flex; flex-direction: column; gap: 10px; }
+
+.card {
+  background: var(--color-bg-white);
+  border-radius: 32px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconBadge {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cardLabel {
+  font-family: var(--font-ui);
+  font-size: var(--fs-sub);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.cardValue {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.valueNum {
+  font-family: var(--font-ui);
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--color-green-primary);
+  line-height: 1;
+}
+
+.valueDenom {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.sliderWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.slider {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--color-green-primary);
+  cursor: pointer;
+}
+
+.sliderLabels {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sliderLabels span {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--color-text-placeholder);
+}
+
+.footer {
+  padding: 12px var(--page-padding) max(16px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btnPrimary {
+  width: 100%;
+  height: 60px;
+  background: var(--color-green-cta);
+  color: var(--color-bg-white);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-lg-cta);
+  font-weight: var(--fw-bold);
+  transition: opacity var(--duration-fade) var(--ease-fade);
+}
+.btnPrimary:hover { opacity: 0.92; }
+
+.btnSecondary {
+  width: 100%;
+  height: 56px;
+  background: var(--color-green-light);
+  color: var(--color-green-primary);
+  border-radius: var(--radius-xl);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}

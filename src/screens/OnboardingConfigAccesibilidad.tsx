@@ -21,14 +21,13 @@ export function OnboardingConfigAccesibilidad() {
       <AppHeader />
       <OnboardingHeader step={1} totalSteps={4} onBack={() => navigate('/onboarding/accesibilidad')} />
 
-      <div className={styles.titleBar}>
-        <h1 className={styles.title}>Preferencias de accesibilidad</h1>
-      </div>
-
       <main className={styles.main}>
-        <p className={styles.intro}>
-          Personaliza Mira para que se sienta cómoda para ti. Todos los cambios se aplican de inmediato.
-        </p>
+        <div className={styles.titleBar}>
+          <h1 className={styles.title}>Preferencias de accesibilidad</h1>
+          <p className={styles.intro}>
+            Personaliza Mira para que se sienta cómoda para ti. Todos los cambios se aplican de inmediato.
+          </p>
+        </div>
 
         {/* Modo Calma Total */}
         <section className={`${styles.calmCard} ${calmaModo ? styles.calmActive : ''}`}>
@@ -162,10 +161,10 @@ export function OnboardingConfigAccesibilidad() {
           Puedes volver a editar tus preferencias de accesibilidad desde tu Perfil.
         </p>
         <div className={styles.footerActions}>
-          <button className={styles.btnPrimary} onClick={() => navigate('/onboarding/momento')}>
+          <button className={styles.btnPrimary} onClick={() => navigate('/onboarding/identidad')}>
             Guardar y avanzar
           </button>
-          <button className={styles.btnSecondary} onClick={() => navigate('/onboarding/momento')}>
+          <button className={styles.btnSecondary} onClick={() => navigate('/onboarding/identidad')}>
             Omitir y avanzar
           </button>
         </div>

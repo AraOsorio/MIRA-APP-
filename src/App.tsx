@@ -17,6 +17,10 @@ import { CrearMeta } from './screens/CrearMeta'
 import { MetaGuardada } from './screens/MetaGuardada'
 import { Perfil } from './screens/Perfil'
 import { Accesibilidad } from './screens/Accesibilidad'
+import { Cuenta } from './screens/Cuenta'
+import { Escalas } from './screens/Escalas'
+import { Privacidad } from './screens/Privacidad'
+import { Ayuda } from './screens/Ayuda'
 
 function App() {
   return (
@@ -39,7 +43,11 @@ function App() {
         <Route path="/metas/crear" element={<CrearMeta />} />
         <Route path="/metas/guardada" element={<MetaGuardada />} />
         <Route path="/perfil" element={<Perfil />} />
+        <Route path="/perfil/cuenta" element={<Cuenta />} />
         <Route path="/perfil/accesibilidad" element={<Accesibilidad />} />
+        <Route path="/perfil/privacidad" element={<Privacidad />} />
+        <Route path="/perfil/ayuda" element={<Ayuda />} />
+        <Route path="/registro/escalas" element={<Escalas />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>

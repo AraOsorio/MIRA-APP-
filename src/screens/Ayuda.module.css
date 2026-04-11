@@ -1,0 +1,129 @@
+.screen {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+  background: var(--color-bg-alt);
+}
+
+.main {
+  padding: 24px var(--page-padding) max(24px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 80px;
+}
+
+.hero { display: flex; flex-direction: column; gap: 16px; }
+
+.title {
+  font-family: var(--font-ui);
+  font-size: var(--fs-h1);
+  font-weight: 800;
+  color: var(--color-text-near-black);
+  line-height: 1.2;
+}
+
+.searchWrap { width: 100%; }
+
+.searchBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchInput {
+  width: 100%;
+  height: 52px;
+  background: var(--color-bg-card);
+  border-radius: var(--radius-xl);
+  padding: 0 48px 0 18px;
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-primary);
+  border: none;
+  outline: none;
+}
+
+.searchInput::placeholder { color: var(--color-text-placeholder); }
+
+.searchIcon {
+  position: absolute;
+  right: 16px;
+  pointer-events: none;
+}
+
+/* FAQ */
+.faqList { display: flex; flex-direction: column; gap: 8px; }
+
+.faqItem {
+  background: var(--color-bg-white);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.faqBtn {
+  width: 100%;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.faqIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.faqQuestion {
+  flex: 1;
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  line-height: 1.4;
+}
+
+.faqChevron {
+  flex-shrink: 0;
+  transition: transform var(--duration-fade) var(--ease-fade);
+}
+
+.faqChevronOpen { transform: rotate(180deg); }
+
+.faqAnswer {
+  padding: 0 18px 18px;
+  border-radius: 0 0 20px 20px;
+}
+
+.faqAnswerText {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.stepsList { display: flex; flex-direction: column; gap: 8px; }
+
+.orderedList {
+  list-style: decimal;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.orderedItem {
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}

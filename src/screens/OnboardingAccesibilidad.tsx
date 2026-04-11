@@ -9,7 +9,7 @@ export function OnboardingAccesibilidad() {
   return (
     <div className={`${styles.screen} fade-in`}>
       <AppHeader />
-      <OnboardingHeader step={1} totalSteps={4} onBack={() => navigate('/onboarding/identidad')} />
+      <OnboardingHeader step={1} totalSteps={4} onBack={() => navigate('/')} />
 
       <main className={styles.main}>
         {/* Illustration */}
@@ -46,7 +46,7 @@ export function OnboardingAccesibilidad() {
           </button>
           <button
             className={styles.btnSecondary}
-            onClick={() => navigate('/onboarding/momento')}
+            onClick={() => navigate('/onboarding/identidad')}
           >
             No, continuar con el onboarding
           </button>

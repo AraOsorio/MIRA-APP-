@@ -39,7 +39,7 @@ export function Welcome() {
 
       {/* Action buttons */}
       <div className={styles.actions}>
-        <button className={styles.btnPrimary} onClick={() => navigate('/onboarding/identidad')}>
+        <button className={styles.btnPrimary} onClick={() => navigate('/onboarding/accesibilidad')}>
           Empezar
         </button>
         <button className={styles.btnGhost} onClick={() => navigate('/home')}>

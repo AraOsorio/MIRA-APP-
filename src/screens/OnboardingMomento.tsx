@@ -18,7 +18,7 @@ export function OnboardingMomento() {
   return (
     <div className={`${styles.screen} fade-in`}>
       <AppHeader />
-      <OnboardingHeader step={3} totalSteps={4} onBack={() => navigate('/onboarding/accesibilidad')} />
+      <OnboardingHeader step={3} totalSteps={4} onBack={() => navigate('/onboarding/identidad')} />
 
       <main className={styles.main}>
         <div className={styles.headerSection}>
@@ -49,7 +49,7 @@ export function OnboardingMomento() {
         <button className={styles.btnPrimary} onClick={() => navigate('/onboarding/listo')}>
           Siguiente
         </button>
-        <button className={styles.btnSecondary} onClick={() => navigate('/onboarding/accesibilidad')}>
+        <button className={styles.btnSecondary} onClick={() => navigate('/onboarding/identidad')}>
           Volver
         </button>
       </footer>

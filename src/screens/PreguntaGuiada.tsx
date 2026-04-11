@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { AppHeader } from '../components/shared/AppHeader'
 import { OnboardingHeader } from '../components/shared/OnboardingHeader'
-import { BottomNav } from '../components/shared/BottomNav'
+
 import styles from './PreguntaGuiada.module.css'
 
 interface Question {
@@ -133,7 +133,6 @@ export function PreguntaGuiada() {
         <p className={styles.step}>Pregunta {stepNum} de {QUESTIONS.length}</p>
       </footer>
 
-      <BottomNav />
     </div>
   )
 }

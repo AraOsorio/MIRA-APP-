@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AppHeader } from '../components/shared/AppHeader'
-import { BottomNav } from '../components/shared/BottomNav'
+
 import { AiCard } from '../components/shared/AiCard'
 import styles from './EscrituraLibre.module.css'
 
@@ -76,7 +76,6 @@ export function EscrituraLibre() {
         </button>
       </main>
 
-      <BottomNav />
     </div>
   )
 }

@@ -24,16 +24,15 @@ body {
 #root {
   width: 100%;
   max-width: var(--max-width);
-  min-height: 100vh;
   min-height: 100dvh;
   background: var(--color-bg);
-  position: relative;
-  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
 
 .fade-in {

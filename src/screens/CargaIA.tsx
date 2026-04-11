@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import styles from './CargaIA.module.css'
 
@@ -17,6 +17,13 @@ export function CargaIA() {
   const [progress, setProgress] = useState(0)
   const [msgIdx, setMsgIdx] = useState(0)
 
+  // Refs to avoid stale closures and prevent double-navigation in StrictMode
+  const destRef = useRef(dest)
+  const navigateRef = useRef(navigate)
+  const didNavigate = useRef(false)
+  destRef.current = dest
+  navigateRef.current = navigate
+
   useEffect(() => {
     const DURATION = 3000
     const INTERVAL = 30
@@ -31,12 +38,15 @@ export function CargaIA() {
 
       if (pct >= 100) {
         clearInterval(timer)
-        setTimeout(() => navigate(dest), 300)
+        if (!didNavigate.current) {
+          didNavigate.current = true
+          setTimeout(() => navigateRef.current(destRef.current), 300)
+        }
       }
     }, INTERVAL)
 
     return () => clearInterval(timer)
-  }, [dest, navigate])
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   // SVG circle progress
   const R = 80

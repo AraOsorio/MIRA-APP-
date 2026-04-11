@@ -1,12 +1,11 @@
 .screen {
   display: flex;
-  flex-direction: column;
   min-height: 100dvh;
+  flex-direction: column;
   background: var(--color-bg-alt);
 }
 
 .main {
-  flex: 1;
   padding: 32px var(--page-padding);
   display: flex;
   flex-direction: column;
@@ -14,6 +13,7 @@
   max-width: 326px;
   align-self: center;
   width: 100%;
+  padding-bottom: 80px;
 }
 
 .successMsg { display: flex; flex-direction: column; gap: 16px; }
